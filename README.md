@@ -74,9 +74,7 @@ The forecasting models are evaluated using:
 
 ## Contributors
 
-Sai Preeti
-Dishi
-Josheni
+Sai Preeti, Dishi, Josheni
 
 ## Academic Project
 
